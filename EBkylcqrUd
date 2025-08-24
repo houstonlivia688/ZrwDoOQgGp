@@ -1,0 +1,20 @@
+import random
+
+list_of_names = ["Alice", "Bob", "Charlie", "David", "Eve"]
+random_name = random.choice(list_of_names)
+print(f"The randomly selected name is: {random_name}")
+
+drink_prices = {"coffee": 2.50, "tea": 1.75, "juice": 3.00, "soda": 2.25}
+random_drink = random.choice(list(drink_prices.keys()))
+print(f"The randomly selected drink is: {random_drink}")
+
+lucky_numbers = [7, 13, 21, 3, 11]
+random_number = random.choice(lucky_numbers)
+print(f"The randomly selected lucky number is: {random_number}")
+
+coin_flip = random.choice(["Heads", "Tails"])
+print(f"The result of the coin flip is: {coin_flip}")
+
+list_of_colors = ["red", "blue", "green", "yellow"]
+random_color = random.choice(list_of_colors)
+print(f"The randomly selected color is: {random_color}")
